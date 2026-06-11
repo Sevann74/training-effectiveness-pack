@@ -1,0 +1,13 @@
+Role,Competency,Required Proficiency,Current Proficiency,Gap,Notes
+Manufacturing Operator,Deviation Identification,Intermediate,Basic,High,Operators must recognize departures from approved procedures specifications or standards.
+Manufacturing Operator,Deviation Reporting,Intermediate,Basic,High,Operators must report deviations immediately and complete the deviation report within one business day.
+Manufacturing Operator,Immediate Containment Actions,Intermediate,Basic,High,Operators are unsure how to document immediate actions taken to protect product quality and patient safety.
+Manufacturing Operator,Good Documentation Practices,Intermediate,Intermediate,Medium,Documentation is generally acceptable but missing signatures and incomplete records still occur.
+Supervisor or Manager,Deviation Escalation and Initial Review,Advanced,Intermediate,Medium,Supervisors must ensure staff notify QA and submit complete reports for review.
+Supervisor or Manager,Investigation Support,Advanced,Intermediate,Medium,Supervisors support interviews batch record reviews and evidence collection.
+CAPA Owner,CAPA Action Plan Execution,Advanced,Intermediate,High,CAPA owners must track actions provide QA updates and document delays or changes.
+CAPA Owner,CAPA Effectiveness Verification,Advanced,Basic,High,CAPA owners are not consistently planning measurable effectiveness checks.
+Quality Assurance,Root Cause Analysis Facilitation,Advanced,Intermediate,Medium,QA initiates investigation and coordinates subject matter experts.
+Quality Assurance,21 CFR Part 11 and Data Integrity,Advanced,Intermediate,Medium,Electronic records must remain secure retrievable and limited to authorized personnel.
+Training Department,SOP Revision Retraining,Intermediate,Basic,Medium,Training must ensure impacted personnel complete retraining after SOP revisions.
+

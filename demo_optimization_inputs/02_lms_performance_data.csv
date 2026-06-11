@@ -1,0 +1,12 @@
+Question ID,Assessment Item,Related SOP Topic,Attempts,Correct %,Miss Rate %,Common Wrong Answer,Notes
+Q1,When must a Deviation Report Form be completed after identifying a deviation?,Deviation Reporting Steps,142,48,52,Within 5 business days,Learners miss the one business day requirement.
+Q2,Who must be notified without delay when a deviation is identified?,Immediate Action,139,57,43,Supervisor only,Learners omit QA notification.
+Q3,What must be included in the deviation documentation?,Documentation,141,62,38,Description only,Learners miss date time affected process immediate actions and impacted records.
+Q4,Who logs the deviation and assigns a unique tracking number?,Submission Review and Logging,138,71,29,Supervisor or Manager,Some confusion remains between Supervisor review and QA logging.
+Q5,What is the standard investigation completion timeline?,Investigation Process,136,44,56,30 business days,Learners confuse 30 calendar days with business days.
+Q6,What must happen if the investigation timeline needs an extension?,Investigation Process,134,53,47,Extend informally if work continues,Learners miss QA management approval.
+Q7,What is the CAPA owner responsible for?,CAPA Implementation,140,61,39,Only writing the final report,Learners miss action execution tracking updates and completion.
+Q8,How is CAPA effectiveness verified?,CAPA Implementation,137,41,59,Action closure alone,Learners miss follow-up audits or monitoring.
+Q9,Which records must be retained securely and retrievably?,Documentation and Records,132,68,32,Deviation report only,Learners miss supporting evidence logs and investigation records.
+Q10,What standard applies to electronic records?,Documentation and Records,129,55,45,GDP only,Learners miss 21 CFR Part 11 and data integrity.
+

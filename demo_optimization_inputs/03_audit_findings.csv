@@ -1,0 +1,9 @@
+Finding ID,Audit Area,Date,Observed Issue,Related SOP Requirement,Severity,Repeat Finding,Recommended Attention
+AF-2026-014,Deviation Reporting,2026-01-18,Three deviation reports were opened more than one business day after identification,Deviation Report Form completed within one business day,High,Yes,Add escalation decision tree and timing practice.
+AF-2026-015,Immediate Action Documentation,2026-01-18,Immediate containment actions were described verbally but not recorded in two deviation files,Immediate actions taken must be documented,High,Yes,Add scenario requiring learners to choose and document containment actions.
+AF-2026-021,Investigation Timeline,2026-02-07,One investigation exceeded 30 calendar days without QA management extension approval,Investigation completed within 30 calendar days unless extension approved,High,No,Add timeline checkpoint and extension approval practice.
+AF-2026-026,Root Cause Analysis,2026-02-12,Investigation conclusions repeated the event description but did not identify a root cause,Root Cause Analysis identifies fundamental reason for deviation,Medium,Yes,Add root cause vs symptom sorting activity.
+AF-2026-031,CAPA Effectiveness,2026-03-03,CAPA actions were closed without objective effectiveness evidence,Effectiveness verified through follow-up audits or monitoring,High,Yes,Add effectiveness verification examples and practice.
+AF-2026-037,GDP Records,2026-03-15,Deviation file had missing signature and incomplete affected batch reference,Good Documentation Practices and secure retrievable records,Medium,Yes,Add documentation completeness checklist.
+AF-2026-044,Training Communication,2026-04-05,Impacted manufacturing personnel did not complete retraining after SOP revision,Updated SOP revisions communicated and training records maintained,Medium,No,Add revision retraining responsibility reinforcement.
+

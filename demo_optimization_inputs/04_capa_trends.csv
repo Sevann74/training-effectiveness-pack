@@ -1,0 +1,10 @@
+Trend ID,Period,Deviation Category,Count,Trend Direction,Primary Suspected Cause,Related Competency,Comment
+TR-001,Q1 2026,Incorrect batch record entry,11,Increasing,Documentation steps not followed,Good Documentation Practices,Matches SOP deviation log examples and audit findings.
+TR-002,Q1 2026,Missing signature on log,8,Increasing,Incomplete record review,Good Documentation Practices,Recurring GDP weakness.
+TR-003,Q1 2026,Equipment calibration overdue,6,Stable,Ownership handoff unclear,Deviation Identification,Needs clearer escalation and reporting practice.
+TR-004,Q1 2026,Deviation in cleaning procedure,7,Increasing,Procedure not followed and immediate containment not documented,Immediate Containment Actions,Strong candidate for scenario-based practice.
+TR-005,Q1 2026,Material mix-up in weighing area,5,Increasing,Line clearance and deviation escalation uncertainty,Deviation Reporting,Add decision tree for when to stop and notify QA.
+TR-006,Q1 2026,Unlabeled raw material,4,Stable,Labeling check missed,Deviation Identification,Could be reinforced with quick visual recognition check.
+TR-007,Q1 2026,CAPA overdue updates,9,Increasing,CAPA owners not providing regular QA updates,CAPA Action Plan Execution,Needs CAPA owner reinforcement screen.
+TR-008,Q1 2026,CAPA closed without effectiveness check,6,Increasing,Effectiveness criteria not defined,CAPA Effectiveness Verification,High-value optimization target.
+

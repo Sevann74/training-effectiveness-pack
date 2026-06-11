@@ -1,0 +1,8 @@
+Feedback ID,Role,Theme,Observation,Frequency
+MF-001,Manufacturing Supervisor,Escalation uncertainty,Operators usually tell a lead but do not always understand that QA must be notified without delay,Frequent
+MF-002,QA Reviewer,Report completeness,Deviation descriptions often lack affected batch equipment or immediate action details,Frequent
+MF-003,CAPA Owner,CAPA ownership,CAPA owners ask what counts as a meaningful QA update and when changes need approval,Occasional
+MF-004,Training Coordinator,SOP revision retraining,Impacted staff do not always connect SOP revision communication to required retraining completion,Occasional
+MF-005,Manufacturing Manager,Timeline confusion,Team members confuse 30 calendar days with 30 business days for investigation closure,Frequent
+MF-006,QA Manager,Effectiveness evidence,Teams close CAPAs based on task completion rather than follow-up audit or monitoring evidence,Frequent
+MF-007,Manufacturing Operator,Immediate containment,Operators are not confident choosing the first containment action when product quality may be affected,Frequent

@@ -1,0 +1,9 @@
+Incident ID,Date,Area,Summary,Immediate Action Documented,QA Notified Same Day,Report Completed Within 1 Business Day,Investigation Completed Within 30 Calendar Days,CAPA Effectiveness Evidence,Learning Signal
+IR-2026-101,2026-01-09,Storage,Temperature excursion in storage area,Yes,Yes,No,Yes,Pending,Reporting timeline missed despite containment.
+IR-2026-108,2026-01-16,Packaging,Incorrect batch record entry discovered during review,No,Yes,No,No,No,Documentation and timeline gaps.
+IR-2026-116,2026-01-24,Manufacturing,Deviation in cleaning procedure observed after line release,No,No,No,Yes,No,Escalation and containment decision failure.
+IR-2026-124,2026-02-02,Weighing,Material mix-up in weighing area,Yes,No,Yes,No,Pending,QA notification and investigation timeline issues.
+IR-2026-132,2026-02-18,Quality Control,Equipment calibration overdue,Yes,Yes,Yes,No,No,Extension and effectiveness concepts need reinforcement.
+IR-2026-145,2026-03-11,Warehouse,Unlabeled raw material found during cycle count,No,Yes,Yes,Yes,No,Immediate action documentation missing.
+IR-2026-153,2026-03-22,Manufacturing,Improper gowning observed during batch setup,Yes,Yes,Yes,Yes,Yes,Good example for contrast in scenario.
+

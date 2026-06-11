@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --primary: 173 58% 39%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 173 58% 39%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Prevent body scroll when editor is open */
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Modern UI Components */
+@layer components {
+  .modern-card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden;
+  }
+  
+  .modern-card-hover {
+    @apply hover:shadow-lg hover:border-slate-200 transition-all duration-200;
+  }
+  
+  .modern-sidebar {
+    @apply bg-white border-r border-slate-100;
+  }
+  
+  .modern-input {
+    @apply w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm 
+           focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 
+           transition-all placeholder:text-slate-400;
+  }
+  
+  .modern-label {
+    @apply text-[10px] font-semibold text-slate-600 uppercase tracking-wider mb-1.5;
+  }
+  
+  .btn-modern-primary {
+    @apply bg-slate-900 text-white font-medium px-5 py-2.5 rounded-lg 
+           hover:bg-slate-800 active:bg-slate-950 transition-all shadow-sm 
+           flex items-center justify-center gap-2;
+  }
+  
+  .btn-modern-secondary {
+    @apply bg-white text-slate-700 font-medium px-5 py-2.5 rounded-lg 
+           border border-slate-200 hover:bg-slate-50 hover:border-slate-300 
+           transition-all flex items-center justify-center gap-2;
+  }
+  
+  .section-divider {
+    @apply border-t border-slate-100 my-6;
+  }
+}
